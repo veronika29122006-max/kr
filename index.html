@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asana — центр йоги и медитации</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="/" class="logo">Āsana<span>.</span></a>
+            <nav class="nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="schedule.html">Расписание и цены</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <!-- Кнопки входа/профиля -->
+            <div class="auth-buttons" id="authButtons">
+                <button class="auth-btn" id="loginBtn">Войти</button>
+                <button class="auth-btn" id="registerBtn">Регистрация</button>
+            </div>
+            <div class="user-profile" id="userProfile" style="display: none;">
+                <span id="userName"></span>
+                <button class="logout-btn" id="logoutBtn">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ СЛАЙДЕР -->
+    <section class="hero-slider" id="heroSlider">
+        <div class="slides" id="slides">
+            <div class="slide" style="background-image: url('img/114.jpg');"></div>
+            <div class="slide" style="background-image: url('img/112.jpg');"></div>
+            <div class="slide" style="background-image: url('img/113.jpg');"></div>
+        </div>
+        <button class="slider-btn prev" id="prevSlide">&#10094;</button>
+        <button class="slider-btn next" id="nextSlide">&#10095;</button>
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- О ЦЕНТРЕ -->
+    <section class="about">
+        <div class="container about__grid">
+            <div class="about__content">
+                <h2 class="about__title">Гармония тела и разума</h2>
+                <p class="about__text">Центр Āsana — это пространство, где древние практики йоги встречаются с современным комфортом. Мы создали место для тех, кто ищет баланс, хочет укрепить здоровье и научиться слушать себя.</p>
+                <p class="about__text">Наши занятия подходят для любого уровня подготовки. Опытные инструкторы помогут вам сделать первые шаги или углубить существующую практику.</p>
+            </div>
+            <div>
+                <img src="img/111.jpg" alt="Интерьер студии" class="about__image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРЕПОДАВАТЕЛИ -->
+    <section class="teachers">
+        <div class="container">
+            <h2 class="section-title">Преподаватели</h2>
+            <div class="teachers__grid">
+                <!-- Карточка 1 -->
+                <div class="teacher-card">
+                    <img src="img/1.jpg" alt="Анна" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Анна Петрова</div>
+                        <div class="teacher-card__age">Возраст: 29 лет</div>
+                        <div class="teacher-card__exp">Стаж: 7 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Сертифицированный инструктор по Хатха-йоге (RYT 200). Специализируется на мягких практиках и йогатерапии.
+                    </div>
+                </div>
+                <!-- Карточка 2 -->
+                <div class="teacher-card">
+                    <img src="img/4.jpg" alt="Михаил" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Михаил Соколов</div>
+                        <div class="teacher-card__age">Возраст: 34 года</div>
+                        <div class="teacher-card__exp">Стаж: 10 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Мастер Аштанга-виньяса йоги. Проводит интенсивные практики и семинары по дыханию.
+                    </div>
+                </div>
+                <!-- Карточка 3 -->
+                <div class="teacher-card">
+                    <img src="img/2.jpg" alt="Елена" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Елена Иванова</div>
+                        <div class="teacher-card__age">Возраст: 27 лет</div>
+                        <div class="teacher-card__exp">Стаж: 5 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Инструктор по йоге нидра и медитации. Помогает снять стресс и восстановить энергетический баланс.
+                    </div>
+                </div>
+                <!-- Карточка 4 -->
+                <div class="teacher-card">
+                    <img src="img/3.jpg" alt="Дмитрий" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Дмитрий Орлов</div>
+                        <div class="teacher-card__age">Возраст: 41 год</div>
+                        <div class="teacher-card__exp">Стаж: 15 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Эксперт по йога-сутрам и философии. Ведёт теоретические курсы и практикумы.
+                    </div>
+                </div>
+                <!-- Карточка 5 -->
+                <div class="teacher-card">
+                    <img src="img/5.jpg" alt="Мария" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Мария Волкова</div>
+                        <div class="teacher-card__age">Возраст: 31 год</div>
+                        <div class="teacher-card__exp">Стаж: 8 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Специалист по Кундалини-йоге. Проводит динамические практики и медитации для раскрытия внутреннего потенциала.
+                    </div>
+                </div>
+                <!-- Карточка 6 -->
+                <div class="teacher-card">
+                    <img src="img/6.webp" alt="Алексей" class="teacher-card__image">
+                    <div class="teacher-card__info">
+                        <div class="teacher-card__name">Алексей Новиков</div>
+                        <div class="teacher-card__age">Возраст: 38 лет</div>
+                        <div class="teacher-card__exp">Стаж: 12 лет</div>
+                    </div>
+                    <div class="teacher-card__details">
+                        Инструктор по Айенгар-йоге. Использует пропсы и индивидуальный подход для безопасной практики.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы</h2>
+            <div class="reviews-slider" id="reviewsSlider">
+                <div class="reviews-slides" id="reviewsSlides">
+                    <!-- Отзывы будут загружаться динамически -->
+                </div>
+                <button class="slider-btn prev" id="prevReview">&#10094;</button>
+                <button class="slider-btn next" id="nextReview">&#10095;</button>
+            </div>
+            
+            <!-- Форма добавления отзыва (видна только авторизованным) -->
+            <div class="add-review-form" id="addReviewForm" style="display: none;">
+                <h3 class="add-review-title">Оставить отзыв</h3>
+                <textarea id="newReviewText" placeholder="Поделитесь впечатлениями о нашем центре..." rows="4"></textarea>
+                <button id="submitReviewBtn" class="form-btn">Оставить отзыв</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- БЛОК С КНОПКОЙ ЗАПИСИ -->
+    <section class="cta">
+        <div class="container cta__inner">
+            <h2 class="cta__title">Начните практику сегодня</h2>
+            <p class="cta__text">Первое пробное занятие — 300₽. Познакомьтесь с центром и выберите удобное время.</p>
+            <a href="#" class="cta__btn">Записаться на занятия</a>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__social">
+                <a>Telegram</a>
+                <a>VK</a>
+            </div>
+            <div class="footer__copy">
+                © 2026 Центр йоги и медитации Āsana. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ПОДКЛЮЧЕНИЕ СКРИПТОВ -->
+    <script src="js/script.js"></script>
+</body>
+</html>

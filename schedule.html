@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Āsana — Расписание и цены</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Āsana<span>.</span></a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="schedule.html" class="active">Расписание и цены</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <!-- КНОПКИ АВТОРИЗАЦИИ (такие же как на главной) -->
+            <div class="auth-buttons" id="authButtons">
+                <button class="auth-btn" id="loginBtn">Войти</button>
+                <button class="auth-btn" id="registerBtn">Регистрация</button>
+            </div>
+            <div class="user-profile" id="userProfile" style="display: none;">
+                <span id="userName"></span>
+                <button class="logout-btn" id="logoutBtn">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Расписание и цены</h1>
+                <p class="page-subtitle">Выберите удобное время и формат занятий</p>
+            </div>
+        </section>
+
+        <section class="schedule">
+            <div class="container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="day">Дневные занятия</button>
+                    <button class="tab-btn" data-tab="evening">Вечерние занятия</button>
+                </div>
+
+                <div class="tab-content active" id="day-schedule">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr><th>День недели</th><th>Время</th><th>Занятие</th><th>Инструктор</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Понедельник</td><td>10:00 – 11:30</td><td>Хатха-йога</td><td>Анна Петрова</td></tr>
+                            <tr><td>Среда</td><td>11:00 – 12:30</td><td>Йога для начинающих</td><td>Елена Иванова</td></tr>
+                            <tr><td>Пятница</td><td>10:00 – 11:30</td><td>Мягкая йога</td><td>Анна Петрова</td></tr>
+                            <tr><td>Суббота</td><td>12:00 – 13:30</td><td>Йога нидра</td><td>Елена Иванова</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="tab-content" id="evening-schedule">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr><th>День недели</th><th>Время</th><th>Занятие</th><th>Инструктор</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Вторник</td><td>19:00 – 20:30</td><td>Аштанга-йога</td><td>Михаил Соколов</td></tr>
+                            <tr><td>Четверг</td><td>18:30 – 20:00</td><td>Хатха-йога (продвинутые)</td><td>Михаил Соколов</td></tr>
+                            <tr><td>Пятница</td><td>19:00 – 20:30</td><td>Медитация и пранаяма</td><td>Дмитрий Орлов</td></tr>
+                            <tr><td>Воскресенье</td><td>18:00 – 19:30</td><td>Восстанавливающая йога</td><td>Анна Петрова</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="prices">
+            <div class="container">
+                <h2 class="section-title">Абонементы</h2>
+                <div class="prices__grid">
+                    <div class="price-card">
+                        <div class="price-card__title">Разовое занятие</div>
+                        <div class="price-card__price">500 ₽</div>
+                        <ul class="price-card__features"><li>Одно занятие по расписанию</li><li>Вода и чай включены</li></ul>
+                        <a href="#" class="price-card__btn booking-trigger">Записаться</a>
+                    </div>
+                    <div class="price-card">
+                        <div class="price-card__title">Абонемент на 10 занятий</div>
+                        <div class="price-card__price">2800 ₽</div>
+                        <ul class="price-card__features"><li>10 занятий в месяц</li><li>Срок действия 30 дней</li><li>Можно заморозить на 7 дней</li></ul>
+                        <a href="#" class="price-card__btn booking-trigger">Записаться</a>
+                    </div>
+                    <div class="price-card">
+                        <div class="price-card__title">Безлимит на месяц</div>
+                        <div class="price-card__price">5200 ₽</div>
+                        <ul class="price-card__features"><li>Неограниченное число занятий</li><li>Срок действия 30 дней</li><li>Приоритетная запись</li></ul>
+                        <a href="#" class="price-card__btn booking-trigger">Записаться</a>
+                    </div>
+                </div>
+                <p class="prices__note">* Действуют абонементы на 3 и 6 месяцев – уточняйте у администратора.</p>
+            </div>
+        </section>
+    </main>
+
+    <section class="cta">
+        <div class="container cta__inner">
+            <h2 class="cta__title">Начните практику сегодня</h2>
+            <p class="cta__text">Первое пробное занятие — 300₽. Познакомьтесь с центром и выберите удобное время.</p>
+            <a href="#" class="cta__btn booking-trigger">Записаться на занятия</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__social"><a>Telegram</a><a>VK</a></div>
+            <div class="footer__copy">© 2026 Центр йоги и медитации Āsana. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

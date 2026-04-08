@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Āsana — Контакты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Āsana<span>.</span></a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="schedule.html">Расписание и цены</a>
+                <a href="contacts.html" class="active">Контакты</a>
+            </nav>
+            <!-- КНОПКИ АВТОРИЗАЦИИ (такие же как на главной) -->
+            <div class="auth-buttons" id="authButtons">
+                <button class="auth-btn" id="loginBtn">Войти</button>
+                <button class="auth-btn" id="registerBtn">Регистрация</button>
+            </div>
+            <div class="user-profile" id="userProfile" style="display: none;">
+                <span id="userName"></span>
+                <button class="logout-btn" id="logoutBtn">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Контакты</h1>
+                <p class="page-subtitle">Всегда на связи и ждём вас в гости</p>
+            </div>
+        </section>
+
+        <section class="contacts-info">
+            <div class="container">
+                <div class="contacts__grid">
+                    <div class="contacts__details">
+                        <h2 class="contacts__title">Как нас найти</h2>
+                        <div class="contacts__item">
+                            <div class="contacts__icon">📍</div>
+                            <div class="contacts__text">
+                                <strong>Адрес:</strong> г. Москва, ул. Тверская, д. 15, офис 305<br>
+                                <span style="font-size: 14px; color: #7c9a92;">(вход с Садового кольца, 3 этаж)</span>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <div class="contacts__icon">📞</div>
+                            <div class="contacts__text">
+                                <strong>Телефон:</strong> <a href="tel:+74951234567">+7 (999) 999-99-99</a>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <div class="contacts__icon">✉️</div>
+                            <div class="contacts__text">
+                                <strong>Email:</strong> <a href="mailto:info@asana.center">info@asana.center</a>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <div class="contacts__icon">⏰</div>
+                            <div class="contacts__text">
+                                <strong>Часы работы:</strong> ежедневно с 09:00 до 22:00
+                            </div>
+                        </div>
+                        <div class="contacts__social">
+                            <p><strong>Мы в соцсетях:</strong></p>
+                            <div style="display: flex; gap: 15px; margin-top: 10px;">
+                                <a style="color: #4a6b65; text-decoration: none;">📱 Telegram</a>
+                                <a style="color: #4a6b65; text-decoration: none;">📘 VK</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contacts__map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.2528984492073!2d37.61583531593184!3d55.760379980553535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5b6b8f3f6f%3A0x4b8b5d8f7f8f8f8f!2z0JzQvtGB0LrQstCwLCDQvtC_0LvQsNGB0YLRjw!5e0!3m2!1sru!2sru!4v1684567890123!5m2!1sru!2sru" 
+                            width="100%" 
+                            height="350" 
+                            style="border:0; border-radius: 20px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                        <p style="margin-top: 10px; color: #7c9a92; font-size: 14px;">Ориентир: метро Тверская, выход к театру</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="container">
+                <h2 class="section-title">Остались вопросы?</h2>
+                <p class="form-intro">Напишите нам, и мы свяжемся с вами в ближайшее время</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group"><input type="text" placeholder="Ваше имя" required></div>
+                    <div class="form-group"><input type="tel" placeholder="Телефон" required></div>
+                    <div class="form-group"><input type="email" placeholder="Email (необязательно)"></div>
+                    <div class="form-group"><textarea placeholder="Сообщение" rows="4" required></textarea></div>
+                    <button type="submit" class="form-btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__social"><a>Telegram</a><a>VK</a></div>
+            <div class="footer__copy">© 2026 Центр йоги и медитации Āsana. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
